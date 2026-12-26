@@ -3,7 +3,7 @@
 **Cybersecurity Student at ENSA Marrakech | Backend Developer**
 
 I build APIs with Node.js and automations with Python, and I'm learning
-to break and secure them. My focus: API, cloud and AI agent security.
+to break and secure them. My focus: API, cloud and AI security.
 
 ---
 
@@ -14,12 +14,12 @@ to break and secure them. My focus: API, cloud and AI agent security.
 - **Tools:** Git, GitHub
 
 ## 🌱 Currently Learning
-Linux, networking, TypeScript and API security
+networking, database modeling and API security
 
 ## 📌 Featured Projects
-- **[FiAPI]():** what it does, and what you secured or solved
+- **[FiAPI](https://github.com/ChoujaaOmar/FiAPI):** Bank system, uses JWT authentication, ACID tansactions rate limiting and caching. 
 
 ## 📫 Contact
-[LinkedIn]() · [Email](mailto:your@email.com)
+[LinkedIn](linkedin.com/in/omar-choujaa-b714413a1) · [Email](primaryomar01@gmail.com)
 
 Open to internships and remote opportunities.

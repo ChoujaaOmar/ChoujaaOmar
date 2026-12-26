@@ -14,13 +14,16 @@ to break and secure them. My focus: API, cloud and AI security.
 - **Tools:** Git, GitHub
 
 ## 🌱 Currently Learning
-networking, database modeling and API security
+Networking, database modeling and API security
 
 ## 📌 Featured Projects
-- **[FiAPI](https://github.com/ChoujaaOmar/FiAPI):** Bank system, uses JWT authentication, ACID tansactions rate limiting and caching. 
+### [FiAPI](https://github.com/ChoujaaOmar/FiAPI): Banking API
+Create accounts, deposit, withdraw and transfer money.
+- ACID transactions in PostgreSQL
+- JWT authentication with access and refresh tokens
+- Rate limiting and caching with Redis
 
 ## 📫 Contact
-LinkedIn: [Omar Choujaa](https://linkedin.com/in/omar-choujaa-b714413a1)
-Email: primaryomar01@gmail.com
+[LinkedIn](https://linkedin.com/in/omar-choujaa-b714413a1) · [Email](mailto:primaryomar01@gmail.com)
 
 Open to internships and remote opportunities.

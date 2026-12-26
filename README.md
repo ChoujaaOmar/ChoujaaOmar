@@ -20,6 +20,6 @@ networking, database modeling and API security
 - **[FiAPI](https://github.com/ChoujaaOmar/FiAPI):** Bank system, uses JWT authentication, ACID tansactions rate limiting and caching. 
 
 ## 📫 Contact
-[LinkedIn](linkedin.com/in/omar-choujaa-b714413a1) · [Email](primaryomar01@gmail.com)
+[LinkedIn](https://linkedin.com/in/omar-choujaa-b714413a1) · [Email](primaryomar01@gmail.com)
 
 Open to internships and remote opportunities.

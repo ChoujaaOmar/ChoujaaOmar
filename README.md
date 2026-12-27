@@ -8,7 +8,7 @@ My focus: API, cloud and AI security.
 ---
 
 ## 🛠️ Tech Stack
-- **Languages:** JavaScript, C
+- **Languages:** JavaScript, Python, C
 - **Backend:** Node.js, Express.js, REST APIs
 - **Data:** PostgreSQL, MongoDB, Redis
 - **Tools:** Git, GitHub

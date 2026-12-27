@@ -1,6 +1,6 @@
 # Hi, I'm Choujaa Omar 👋
 
-**Cybersecurity Student at ENSA Marrakech | Backend Developer**
+**Cybersecurity Student | Backend Developer**
 
 I build APIs with Node.js, and I'm learning to break and secure them.
 My focus: API, cloud and AI security.
